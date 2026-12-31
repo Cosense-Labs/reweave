@@ -1,0 +1,12 @@
+{
+  "comment": "Reweave architecture hyperparameters for convert_checkpoint.py. Edit here when the architecture changes.",
+  "num_encoder_layers": 12,
+  "total_base_lm_decoder_layers": 36,
+  "cross_decoder_layer_indices": [11, 12, 14, 17, 20, 23, 26, 29, 32, 35],
+  "cross_decoder_kv_tied_pairs": [[11, 12], [14, 17], [20, 23], [26, 29]],
+  "lora": {
+    "encoder": { "r": 64, "alpha": 64 },
+    "decoder": { "r": 128, "alpha": 128 },
+    "cross_decoder": { "r": 128, "alpha": 128 }
+  }
+}

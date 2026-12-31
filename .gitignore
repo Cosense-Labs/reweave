@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# .*
+
+/downloaded_models
+
+/Reweave-Preview-Datasets
+/Reweave-5.5B-Research-Preview
+/reweave_checkpoints
+
+*.deb
+.env
+.vscode
+.ruff_cache
+
+/wandb
+
