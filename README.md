@@ -6,7 +6,7 @@ decoder layers cross-attend to. A `memory_layer` text supplied per request
 is encoded once and attended during generation, giving the model a
 persistent memory channel without growing the prompt.
 
-Blog Post: ["A Memory-Augmented Large Language Model"](https://jonathan-okorie.github.io/posts/a-memory-augmented-llm).
+Blog Post: ["A Memory-Augmented Large Language Model"](https://jonathan-okorie.cosenselabs.com/posts/a-memory-augmented-llm).
 
 **Other Links:** [Reweave preview model on Hugging Face](https://huggingface.co/cosense-labs/Reweave-5.5B-Research-Preview) · [Reweave preview datasets on Hugging Face](https://huggingface.co/datasets/cosense-labs/Reweave-Preview-Datasets)
 
